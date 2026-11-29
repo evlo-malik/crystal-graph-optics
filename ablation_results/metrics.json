@@ -1,0 +1,123 @@
+{
+  "start_utc": "2026-11-29T06:21:08.776776+00:00",
+  "seeds": [
+    11,
+    41,
+    83,
+    127,
+    173
+  ],
+  "test_crystals": 539,
+  "test_chemical_systems": 386,
+  "split_manifest_sha256": "90f613d6bea81485445c700a1e0f578ca3327cf18a89adf20abd650b6590b95c",
+  "per_seed": [
+    {
+      "seed": 11,
+      "graph": {
+        "selected_epoch": 26,
+        "epochs_run": 28,
+        "validation_mae": 0.44027647559294014,
+        "test_mae": 0.3647221451115844
+      },
+      "edgeless": {
+        "selected_epoch": 23,
+        "epochs_run": 28,
+        "validation_mae": 0.4982289181102914,
+        "test_mae": 0.39078233159753034
+      },
+      "edgeless_minus_graph_mae": 0.026060186485945932,
+      "chemistry_bootstrap_95pct": [
+        0.006814254114055823,
+        0.04453069032875003
+      ]
+    },
+    {
+      "seed": 41,
+      "graph": {
+        "selected_epoch": 14,
+        "epochs_run": 20,
+        "validation_mae": 0.45266944296525385,
+        "test_mae": 0.36760012985596735
+      },
+      "edgeless": {
+        "selected_epoch": 20,
+        "epochs_run": 26,
+        "validation_mae": 0.4883745238512487,
+        "test_mae": 0.38759872128831213
+      },
+      "edgeless_minus_graph_mae": 0.019998591432344663,
+      "chemistry_bootstrap_95pct": [
+        0.0032665387604567343,
+        0.03650625361243367
+      ]
+    },
+    {
+      "seed": 83,
+      "graph": {
+        "selected_epoch": 25,
+        "epochs_run": 28,
+        "validation_mae": 0.446670164088621,
+        "test_mae": 0.3567282679999721
+      },
+      "edgeless": {
+        "selected_epoch": 28,
+        "epochs_run": 28,
+        "validation_mae": 0.4992876747864334,
+        "test_mae": 0.39205672066821246
+      },
+      "edgeless_minus_graph_mae": 0.03532845266824038,
+      "chemistry_bootstrap_95pct": [
+        0.018408561691504333,
+        0.05172897547395614
+      ]
+    },
+    {
+      "seed": 127,
+      "graph": {
+        "selected_epoch": 18,
+        "epochs_run": 24,
+        "validation_mae": 0.44549439665218593,
+        "test_mae": 0.36245394451891855
+      },
+      "edgeless": {
+        "selected_epoch": 25,
+        "epochs_run": 28,
+        "validation_mae": 0.49673506714920956,
+        "test_mae": 0.39778936087948596
+      },
+      "edgeless_minus_graph_mae": 0.035335416360567445,
+      "chemistry_bootstrap_95pct": [
+        0.015375708607852421,
+        0.05452933336366318
+      ]
+    },
+    {
+      "seed": 173,
+      "graph": {
+        "selected_epoch": 28,
+        "epochs_run": 28,
+        "validation_mae": 0.4504696481492543,
+        "test_mae": 0.3526478624824692
+      },
+      "edgeless": {
+        "selected_epoch": 20,
+        "epochs_run": 26,
+        "validation_mae": 0.49966135432366776,
+        "test_mae": 0.39152260533634897
+      },
+      "edgeless_minus_graph_mae": 0.0388747428538798,
+      "chemistry_bootstrap_95pct": [
+        0.02507163348815311,
+        0.053799177699349374
+      ]
+    }
+  ],
+  "mean_paired_mae_improvement": 0.03111947796019564,
+  "sd_of_paired_improvement_across_seeds": 0.007824709030479233,
+  "mean_graph_mae": 0.3608304699937823,
+  "mean_edgeless_mae": 0.391949947953978,
+  "mean_improvement_chemistry_bootstrap_95pct": [
+    0.01796780006108077,
+    0.043016433438530816
+  ]
+}

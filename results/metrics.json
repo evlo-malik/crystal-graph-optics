@@ -1,0 +1,99 @@
+{
+  "source_sha256": "83befa09bc2ec2f4b6143afc413157827a90e5e2e42c1eb507ccfa01bf26a1d6",
+  "start_utc": "2026-11-29T06:19:14.660055+00:00",
+  "elapsed_seconds": 20.987169167026877,
+  "graph_seconds": 10.559082416817546,
+  "gnn_fit_and_validation_seconds": 8.694748416077346,
+  "platform": "Darwin",
+  "architecture": "arm64",
+  "python": "3.13.3",
+  "packages": {
+    "torch": "2.8.0",
+    "numpy": "2.2.4",
+    "ase": "3.25.0",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.15.2"
+  },
+  "cpu_threads": 2,
+  "seed": 41,
+  "parameter_count": 16481,
+  "max_epochs": 28,
+  "epochs_run": 20,
+  "selected_epoch": 14,
+  "split_counts": {
+    "train": {
+      "crystals": 3687,
+      "systems": 2408
+    },
+    "validation": {
+      "crystals": 536,
+      "systems": 374
+    },
+    "test": {
+      "crystals": 539,
+      "systems": 386
+    },
+    "hafnia": {
+      "crystals": 2,
+      "systems": 1
+    }
+  },
+  "train_median": 2.048316625915045,
+  "metrics": {
+    "validation": {
+      "gnn": {
+        "mae": 0.45266944296525385,
+        "rmse": 2.9965115208608477,
+        "bias_pred_minus_target": -0.27981098655396597
+      },
+      "composition_trees": {
+        "mae": 0.569829552552518,
+        "rmse": 3.0831180260223863,
+        "bias_pred_minus_target": -0.1448136563647276
+      },
+      "train_median": {
+        "mae": 0.8996726700961035,
+        "rmse": 3.178340017960424,
+        "bias_pred_minus_target": -0.5554563978819812
+      }
+    },
+    "test": {
+      "gnn": {
+        "mae": 0.36760012985596735,
+        "rmse": 1.7498297186882823,
+        "bias_pred_minus_target": -0.16354003052396565
+      },
+      "composition_trees": {
+        "mae": 0.4636529093403809,
+        "rmse": 1.7606952505670217,
+        "bias_pred_minus_target": -0.03600887855002801
+      },
+      "train_median": {
+        "mae": 0.7227574183823329,
+        "rmse": 1.938945379068576,
+        "bias_pred_minus_target": -0.41382264246496286
+      },
+      "gnn_minus_trees_mae_chemistry_bootstrap_95pct": [
+        -0.14423686904344277,
+        -0.05294561904238722
+      ]
+    },
+    "hafnia": {
+      "gnn": {
+        "mae": 0.1565895696311823,
+        "rmse": 0.15676552362657364,
+        "bias_pred_minus_target": 0.1565895696311823
+      },
+      "composition_trees": {
+        "mae": 0.04106408547151408,
+        "rmse": 0.04694324205319438,
+        "bias_pred_minus_target": 0.04106408547151408
+      },
+      "train_median": {
+        "mae": 0.16782918558017657,
+        "rmse": 0.16936364542415333,
+        "bias_pred_minus_target": -0.16782918558017657
+      }
+    }
+  }
+}
